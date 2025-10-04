@@ -1,0 +1,18 @@
+def draw_christmas_tree(height):
+    # Draw the leafy part
+    for i in range(height):
+        spaces = ' ' * (height - i - 1)
+        leaves = '*' * (2 * i + 1)
+        print(spaces + leaves)
+
+    # Draw the trunk
+    trunk_width = height // 3
+    trunk_height = height // 4
+    trunk_space = ' ' * (height - trunk_width // 2 - 1)
+    for _ in range(trunk_height):
+        print(trunk_space + '|' * trunk_width)
+
+# Customize the tree height here
+tree_height = 20
+draw_christmas_tree(tree_height)
+
